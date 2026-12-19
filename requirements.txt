@@ -1,0 +1,6 @@
+# Python packages needed inside Blender's Python (Blender 4.3, Python 3.11)
+ultralytics==8.4.235
+shapely==2.1.2
+opencv-python
+pillow
+numpy<2
